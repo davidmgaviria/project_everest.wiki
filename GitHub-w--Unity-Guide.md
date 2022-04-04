@@ -1,5 +1,3 @@
-# **GitHub w/ Unity Guide**
-
 ### Installation and Set-Up
 In order to use this easily, we’ll need to set up GitHub Desktop and configure some settings in Unity.
 1.	Download and install GitHub Desktop
