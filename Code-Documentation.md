@@ -29,3 +29,4 @@ The _CameraFollow_ script has two parts.  In part 1, the script first calculates
 
 
 ### Camera Gizmo & Offset
+Upon opening the screen editor, you will notice a red box around the Player.  This is the Camera threshold, or the boundary the player can move within before the Camera begins moving with the Player.  The threshold is drawn by a Gizmo, and its size can be changed in real time by editing the _followOffset_ serialized field under the _CameraFollow_ script.
