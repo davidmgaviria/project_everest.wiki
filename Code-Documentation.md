@@ -12,9 +12,11 @@ Player death is managed through the _PlayerDeath_ script.  This script implement
 
 
 ## Obstacles
+
 ### Spikes & Void
 The spike and void obstacles are two stationary obstacles that kill the player upon contact.  Both have the "Death" gameObject tag, which triggers the _PlayerDeath_ script.
 
 ### Moving Platforms
+The moving platforms are a more complicated obstacle which moves back and forth across the map.  The entire object is composed of the platform itself, the waypoints, and the _WaypointFollower_ script.  The waypoints are invisible points that can be placed anywhere on the map, and moved around in the scene editor.  Additional waypoints can be added, though one must make sure to update the _Waypoints_ serialized field in the _WaypointFollower_ script if done so.  The _WaypointFollower_ script simply instructs the platform to follow a waypoint; switching to the next waypoint in the list whenever a waypoint is reached.
 
 
