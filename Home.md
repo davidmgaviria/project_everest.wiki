@@ -1,4 +1,4 @@
-**GitHub w/ Unity Guide**
+### **GitHub w/ Unity Guide**
 
 Installation and Set-Up
 In order to use this easily, we’ll need to set up GitHub Desktop and configure some settings in Unity.
@@ -19,7 +19,7 @@ Transferring Files from GitHub to Unity
 
 Transferring Files from Unity to GitHub, Making Commits & Pull Requests
 1.	Open GitHub Desktop and select the project_everest repository
-2.	Select the branch you are working in (or create a new one), then click “Open in Explorer”.  NEVER WRITE TO THE MAIN BRANCH!
+2.	Select the branch you are working in (or create a new one), then click “Open in Explorer”.  **NEVER WRITE TO THE MAIN BRANCH!**
 3.	Copy the Assets, Package, and ProjectSetting folder from your Unity project to the project_everest folder; after a few seconds you should see a number of files come up on GitHub desktop with the edits you have made  
 4.	Write a name and description for your edits (so that others can understand what you have done), and then select “Push to Origin”
 5.	When you are done making all your changes and wish for your code to be integrated into the main branch, select your branch and click “Create Pull Request”, with a brief name and description.
