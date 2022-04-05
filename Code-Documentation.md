@@ -14,7 +14,7 @@ Player death is managed through the _PlayerDeath_ script.  This script implement
 # Avalanche 
 
 ### Avalanche Spawning
-The avalanche spawner consists of an immobile, non-collider bar situated at the top of the screen (which also becomes invisible upon start).  This bar can be adjusted in size by simply physically stretching or shrinking its shape.  Boulder objects will spawn at random along the length of the bar, after the given _respawnDelay_ has expired.  The amount of boulders that spawn every "Avalanche" is given by the _boulderCount_ field.
+The avalanche spawner consists of an immobile, non-collider bar situated at the top of the screen (which also becomes invisible upon start).  This bar can be adjusted in size by simply physically stretching or shrinking its shape.  Boulder objects will spawn at random along the length of the bar, after the given _respawnDelay_ has expired.  The amount of boulders that spawn every "Avalanche" is given by the _boulderNumber_ field.
 
 ### Boulder Object
 The Boulder Object is a simple 2D circle Rigidbody, with a collider and a script.  Boulders are spawned by the _Avalanche_ script, and then fall according to the gravity value applied to their Rigidbody.  Upon collision with a non-boulder object (including the void), the boulder will despawn.  The boulder also has an autodespawn feature, the time of which can be modified in the _despawnTime_ field, in order to make sure the Boulder despawns even if it does not collied into anything.
