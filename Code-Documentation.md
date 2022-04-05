@@ -11,7 +11,7 @@ Player death is managed through the _PlayerDeath_ script.  This script implement
 
 
 
-## Avalanche 
+# Avalanche 
 
 ### Avalanche Spawning
 The avalanche spawner consists of an immobile, non-collider, bar situated at the top of the screen (which also becomes invisible upon start).  This bar can be adjusted in size by simply physically stretching or shrinking its shape.  Boulder objects will spawn at random along the length of the bar, after the given _respawnDelay_ has expired.  The amount of boulders that spawn every "Avalanche" is given by the _boulderCount_ field.
@@ -21,7 +21,7 @@ The Boulder Object is a simple 2D circle Rigidbody, with a collider and a script
 
 
 
-## Obstacles
+# Obstacles
 
 ### Spikes & Void
 The spike and void obstacles are two stationary obstacles that kill the player upon contact.  Both have the "Death" gameObject tag, which triggers the _PlayerDeath_ script.
@@ -31,7 +31,7 @@ The moving platforms are a more complicated obstacle which moves back and forth 
 
 
 
-## Camera
+# Camera
 The Camera is a Mario-style implementation, whereby the Camera follows the player only after the player moves a certain distance away from the center.  This is implemented via the _CameraFollow_ script, the details of which follow.
 
 ### CameraFollow Script
