@@ -1,4 +1,4 @@
-## Player & Controls
+# Player & Controls
 
 ### Player 
 The player is 2D Rigidbody prefab, implementing via the Unity game engine.  It contains a sprite renderer, collider, and various scripts to control its behavior.
