@@ -11,15 +11,6 @@ Player death is managed through the _PlayerDeath_ script.  This script implement
 
 
 
-## Obstacles
-
-### Spikes & Void
-The spike and void obstacles are two stationary obstacles that kill the player upon contact.  Both have the "Death" gameObject tag, which triggers the _PlayerDeath_ script.
-
-### Moving Platforms
-The moving platforms are a more complicated obstacle which moves back and forth across the map.  The entire object is composed of the platform itself, the waypoints, and the _WaypointFollower_ script.  The waypoints are invisible points that can be placed anywhere on the map, and moved around in the scene editor.  Additional waypoints can be added, though one must make sure to update the _Waypoints_ serialized field in the _WaypointFollower_ script if done so.  The _WaypointFollower_ script simply instructs the platform to follow a waypoint; switching to the next waypoint in the list whenever a waypoint is reached.
-
-
 ## Avalanche 
 
 ### Avalanche Spawning
@@ -28,6 +19,15 @@ The avalanche spawner consists of an immobile, non-collider, bar situated at the
 ### Boulder Object
 The Boulder Object is a simple 2D circle Rigidbody, with a collider and a script.  Boulders are spawned by the _Avalanche_ script, and then fall according to the gravity value applied to their Rigidbody.  Upon collision with a non-boulder object (including the void), the boulder will despawn.  The boulder also has an autodespawn feature, the time of which can be modified in the _despawnTime_ field, in order to make sure the Boulder despawns even if it does not collied into anything.
 
+
+
+## Obstacles
+
+### Spikes & Void
+The spike and void obstacles are two stationary obstacles that kill the player upon contact.  Both have the "Death" gameObject tag, which triggers the _PlayerDeath_ script.
+
+### Moving Platforms
+The moving platforms are a more complicated obstacle which moves back and forth across the map.  The entire object is composed of the platform itself, the waypoints, and the _WaypointFollower_ script.  The waypoints are invisible points that can be placed anywhere on the map, and moved around in the scene editor.  Additional waypoints can be added, though one must make sure to update the _Waypoints_ serialized field in the _WaypointFollower_ script if done so.  The _WaypointFollower_ script simply instructs the platform to follow a waypoint; switching to the next waypoint in the list whenever a waypoint is reached.
 
 
 
