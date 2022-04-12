@@ -1,13 +1,13 @@
 # Player
 The player is 2D Rigidbody prefab, implementing via the Unity game engine.  It contains a sprite renderer, collider, and various scripts to control its behavior.
 
-### Stats
+### Player Stats
 The stats of the user is kept across Scenes in a script called _PlayerStats_.  This script is never inserted into any scene, but rather holds several static fields that can be accessed from anywhere in the game (via PlayerStats._fieldname_).  
 
-### Controls
+### Player Controls
 Player controls resemble those of the classic 2D platformer game.  The A and D keys control the players left and right movement respectively, while pressing the Space Bar will cause the player to jump.  Note that that character can only jump when touching the ground (ie. no double jumps).
 
-### Death
+### Player Death
 Player death is managed through the _PlayerDeath_ script.  This script implements a _Die()_ function, which resets the Player and Camera location to the spawn point of the Scene (which is initialized upon the first loading of the Scene).  _Die()_ also incorporates a score penalty, which lowers the Player's score whenever they die.  The _Die()_ function is itself called whenever the player has a collision with an gameObject with the "Death" or "Boulder" tag.
 
 
