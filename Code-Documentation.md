@@ -3,7 +3,7 @@
 ### Player 
 The player is 2D Rigidbody prefab, implementing via the Unity game engine.  It contains a sprite renderer, collider, and various scripts to control its behavior.
 
-###Player Stats
+### Player Stats
 The stats of the user is kept across Scenes in a script called _PlayerStats_.  This script is never inserted into any scene, but rather holds several static fields that can be accessed from anywhere in the game (via PlayerStats._fieldname_).  
 
 ### Controls
