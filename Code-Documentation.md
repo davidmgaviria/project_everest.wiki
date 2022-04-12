@@ -10,6 +10,17 @@ Player controls resemble those of the classic 2D platformer game.  The A and D k
 Player death is managed through the _PlayerDeath_ script.  This script implements a _Die()_ function, which resets the current scene upon been called.  The _Die()_ function is itself called whenever the player has a collision with an gameObject with the "Death" or "Boulder" tag.
 
 
+# Coins 
+Coins are implemented in three parts: the Coin prefab, the _CoinCollector_ script, and the CoinGUI.
+
+### Coin Prefab & Script
+The Coin prefab is a basic prefab with a sprite and 2D Collider.  It also has a "Coin" tag, which allows the player to test if it collides with the Coin.  On contact with the Coin, the Coin object is destroyed and _PlayerStat.gameScore_ is incremented by one.  The CoinGUI is then reloaded to display the new value.
+
+### Coin GUI
+The CoinGUI is a text renderer that displays the current score of the player.  The CoinGUI is first initialized at the start of a Scene, set to the value of _PlayerStat.gameScore_.  The GUI does not move, but rather is rendered in a way to always appear in the same spot of the Camera view- ie the top left corner of the screen.  To ensure the CoinGUI works properly, the CoinGUI prefab must be dragged into the level (it will appear strange in the SceneViewer, but will render properly once the game starts).  Then, the TotalCoins.txt file must be added to the _CoinCollector_ script of the Player in that Scene. 
+
+
+
 
 # Avalanche 
 
