@@ -53,3 +53,11 @@ The _CameraFollow_ script has two parts.  In part 1, the script first calculates
 
 ### Camera Gizmo & Offset
 Upon opening the screen editor, you will notice a red box around the Player.  This is the Camera threshold, or the boundary the player can move within before the Camera begins moving with the Player.  The threshold is drawn by a Gizmo, and its size can be changed in real time by editing the _followOffset_ serialized field under the _CameraFollow_ script.
+
+
+# Level Transition
+###Level End Prefab
+The Level End prefab is a simple trigger (box) collider that activates the _LevelTransition_ script when the Player comes into contact with it.  The scene which the Level End prefab will transition to can be changed by altering the name in the _Next Level_ public field under the _LevelTransition_ script.
+
+###Build Setting
+In order for Unity to be able to transition to your scene, you have to ensure it was added to the Build Setting.  To open the Scene you want to add, then go to **File->Build Settings** in the top left corner, then click "Add Open Scene."  The name of your should now pop up under "Scenes in Build".  After that, just exit out of Build Settings (no need to click **Build **or **Build and Run**).
